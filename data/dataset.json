@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "dataSource": "CMP 腾讯文档 Excel 副本",
-  "generatedAt": "2026-11-16T08:56:31.133555+00:00",
+  "generatedAt": "2026-12-01T03:47:06.695894+00:00",
   "source": {
     "mode": "excel-snapshot",
     "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB",
@@ -22235,6 +22235,22 @@
                     "raw": "156.07",
                     "sourceCell": "BE4",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 4481896540,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4481896540",
+                    "sourceCell": "AG4",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5205125939,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5205125939",
+                    "sourceCell": "AM4",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22311,6 +22327,22 @@
                     "raw": "111.14",
                     "sourceCell": "BE5",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 3130879873,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3130879873",
+                    "sourceCell": "AG5",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5632769530,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5632769530",
+                    "sourceCell": "AM5",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22387,6 +22419,22 @@
                     "raw": "——",
                     "sourceCell": "BE6",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG6",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM6",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22463,6 +22511,22 @@
                     "raw": "143.71",
                     "sourceCell": "BE7",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 3309170129,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3309170129",
+                    "sourceCell": "AG7",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5195909378,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5195909378",
+                    "sourceCell": "AM7",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22539,6 +22603,22 @@
                     "raw": "102.32",
                     "sourceCell": "BE8",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 2489934137,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "2489934137",
+                    "sourceCell": "AG8",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4986825650,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4986825650",
+                    "sourceCell": "AM8",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22615,6 +22695,22 @@
                     "raw": "——",
                     "sourceCell": "BE9",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG9",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM9",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22691,6 +22787,22 @@
                     "raw": "152.03",
                     "sourceCell": "BE10",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 3838826902,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3838826902",
+                    "sourceCell": "AG10",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5124163816,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5124163816",
+                    "sourceCell": "AM10",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22767,6 +22879,22 @@
                     "raw": "100.93",
                     "sourceCell": "BE11",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 2481587071,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "2481587071",
+                    "sourceCell": "AG11",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5353825938,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5353825938",
+                    "sourceCell": "AM11",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22843,6 +22971,22 @@
                     "raw": "——",
                     "sourceCell": "BE12",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG12",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM12",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22919,6 +23063,22 @@
                     "raw": "151.7",
                     "sourceCell": "BE13",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 33846597484,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "33846597484",
+                    "sourceCell": "AG13",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4875514558,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4875514558",
+                    "sourceCell": "AM13",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -22995,6 +23155,22 @@
                     "raw": "109.78",
                     "sourceCell": "BE14",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 32515568598,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "32515568598",
+                    "sourceCell": "AG14",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 7094471587,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "7094471587",
+                    "sourceCell": "AM14",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23071,6 +23247,22 @@
                     "raw": "——",
                     "sourceCell": "BE15",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG15",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM15",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23147,6 +23339,22 @@
                     "raw": "120.58",
                     "sourceCell": "BE16",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 33844390682,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "33844390682",
+                    "sourceCell": "AG16",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4924049554,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4924049554",
+                    "sourceCell": "AM16",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23223,6 +23431,22 @@
                     "raw": "113.18",
                     "sourceCell": "BE17",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 32648172245,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "32648172245",
+                    "sourceCell": "AG17",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 6995519845,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "6995519845",
+                    "sourceCell": "AM17",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23299,6 +23523,22 @@
                     "raw": "——",
                     "sourceCell": "BE18",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG18",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM18",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23375,6 +23615,22 @@
                     "raw": "153.66",
                     "sourceCell": "BE19",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 35995456153,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "35995456153",
+                    "sourceCell": "AG19",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4740687005,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4740687005",
+                    "sourceCell": "AM19",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23451,6 +23707,22 @@
                     "raw": "171.75",
                     "sourceCell": "BE20",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 32985530492,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "32985530492",
+                    "sourceCell": "AG20",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 9061204762,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "9061204762",
+                    "sourceCell": "AM20",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23527,6 +23799,22 @@
                     "raw": "——",
                     "sourceCell": "BE21",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG21",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM21",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23603,6 +23891,22 @@
                     "raw": "146.99",
                     "sourceCell": "BE22",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 32623034267,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "32623034267",
+                    "sourceCell": "AG22",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4831196153,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4831196153",
+                    "sourceCell": "AM22",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23679,6 +23983,22 @@
                     "raw": "149.5",
                     "sourceCell": "BE23",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 29756664280,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "29756664280",
+                    "sourceCell": "AG23",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 16994078214,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "16994078214",
+                    "sourceCell": "AM23",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23755,6 +24075,22 @@
                     "raw": "——",
                     "sourceCell": "BE24",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG24",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM24",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23831,6 +24167,22 @@
                     "raw": "150.52",
                     "sourceCell": "BE25",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 5237716660,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5237716660",
+                    "sourceCell": "AG25",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5236189335,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5236189335",
+                    "sourceCell": "AM25",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23907,6 +24259,22 @@
                     "raw": "129.81",
                     "sourceCell": "BE26",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": 3080588080,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3080588080",
+                    "sourceCell": "AG26",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5733476561,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5733476561",
+                    "sourceCell": "AM26",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               },
@@ -23983,6 +24351,22 @@
                     "raw": "——",
                     "sourceCell": "BE27",
                     "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+                  },
+                  "appInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AG27",
+                    "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": null,
+                    "unit": "instructions",
+                    "status": "missing",
+                    "raw": "——",
+                    "sourceCell": "AM27",
+                    "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
                   }
                 }
               }
@@ -24073,6 +24457,22 @@
                 "raw": "156.07",
                 "sourceCell": "BE4",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 4481896540,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4481896540",
+                "sourceCell": "AG4",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5205125939,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5205125939",
+                "sourceCell": "AM4",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24149,6 +24549,22 @@
                 "raw": "111.14",
                 "sourceCell": "BE5",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 3130879873,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3130879873",
+                "sourceCell": "AG5",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5632769530,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5632769530",
+                "sourceCell": "AM5",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24225,6 +24641,22 @@
                 "raw": "——",
                 "sourceCell": "BE6",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG6",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM6",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24301,6 +24733,22 @@
                 "raw": "143.71",
                 "sourceCell": "BE7",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 3309170129,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3309170129",
+                "sourceCell": "AG7",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5195909378,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5195909378",
+                "sourceCell": "AM7",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24377,6 +24825,22 @@
                 "raw": "102.32",
                 "sourceCell": "BE8",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 2489934137,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "2489934137",
+                "sourceCell": "AG8",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4986825650,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4986825650",
+                "sourceCell": "AM8",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24453,6 +24917,22 @@
                 "raw": "——",
                 "sourceCell": "BE9",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG9",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM9",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24529,6 +25009,22 @@
                 "raw": "152.03",
                 "sourceCell": "BE10",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 3838826902,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3838826902",
+                "sourceCell": "AG10",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5124163816,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5124163816",
+                "sourceCell": "AM10",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24605,6 +25101,22 @@
                 "raw": "100.93",
                 "sourceCell": "BE11",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 2481587071,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "2481587071",
+                "sourceCell": "AG11",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5353825938,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5353825938",
+                "sourceCell": "AM11",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24681,6 +25193,22 @@
                 "raw": "——",
                 "sourceCell": "BE12",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG12",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM12",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24757,6 +25285,22 @@
                 "raw": "151.7",
                 "sourceCell": "BE13",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 33846597484,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "33846597484",
+                "sourceCell": "AG13",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4875514558,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4875514558",
+                "sourceCell": "AM13",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24833,6 +25377,22 @@
                 "raw": "109.78",
                 "sourceCell": "BE14",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 32515568598,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "32515568598",
+                "sourceCell": "AG14",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 7094471587,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "7094471587",
+                "sourceCell": "AM14",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24909,6 +25469,22 @@
                 "raw": "——",
                 "sourceCell": "BE15",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG15",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM15",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -24985,6 +25561,22 @@
                 "raw": "120.58",
                 "sourceCell": "BE16",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 33844390682,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "33844390682",
+                "sourceCell": "AG16",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4924049554,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4924049554",
+                "sourceCell": "AM16",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25061,6 +25653,22 @@
                 "raw": "113.18",
                 "sourceCell": "BE17",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 32648172245,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "32648172245",
+                "sourceCell": "AG17",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 6995519845,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "6995519845",
+                "sourceCell": "AM17",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25137,6 +25745,22 @@
                 "raw": "——",
                 "sourceCell": "BE18",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG18",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM18",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25213,6 +25837,22 @@
                 "raw": "153.66",
                 "sourceCell": "BE19",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 35995456153,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "35995456153",
+                "sourceCell": "AG19",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4740687005,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4740687005",
+                "sourceCell": "AM19",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25289,6 +25929,22 @@
                 "raw": "171.75",
                 "sourceCell": "BE20",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 32985530492,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "32985530492",
+                "sourceCell": "AG20",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 9061204762,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "9061204762",
+                "sourceCell": "AM20",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25365,6 +26021,22 @@
                 "raw": "——",
                 "sourceCell": "BE21",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG21",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM21",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25441,6 +26113,22 @@
                 "raw": "146.99",
                 "sourceCell": "BE22",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 32623034267,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "32623034267",
+                "sourceCell": "AG22",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4831196153,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4831196153",
+                "sourceCell": "AM22",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25517,6 +26205,22 @@
                 "raw": "149.5",
                 "sourceCell": "BE23",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 29756664280,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "29756664280",
+                "sourceCell": "AG23",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 16994078214,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "16994078214",
+                "sourceCell": "AM23",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25593,6 +26297,22 @@
                 "raw": "——",
                 "sourceCell": "BE24",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG24",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM24",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25669,6 +26389,22 @@
                 "raw": "150.52",
                 "sourceCell": "BE25",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 5237716660,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5237716660",
+                "sourceCell": "AG25",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5236189335,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5236189335",
+                "sourceCell": "AM25",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25745,6 +26481,22 @@
                 "raw": "129.81",
                 "sourceCell": "BE26",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": 3080588080,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3080588080",
+                "sourceCell": "AG26",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5733476561,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5733476561",
+                "sourceCell": "AM26",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           },
@@ -25821,6 +26573,22 @@
                 "raw": "——",
                 "sourceCell": "BE27",
                 "sourceHeader": "后台稳定内存\n（0.5.0-28）\n\n"
+              },
+              "appInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AG27",
+                "sourceHeader": "指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
+              },
+              "renderServiceInstructionCount": {
+                "value": null,
+                "unit": "instructions",
+                "status": "missing",
+                "raw": "——",
+                "sourceCell": "AM27",
+                "sourceHeader": "render_service指令数\n(kotlin = \"2.2.21-0.5.0-14\"SP5版本）"
               }
             }
           }

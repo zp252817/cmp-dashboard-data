@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "dataSource": "CMP 腾讯文档",
-  "generatedAt": "2026-12-14T06:39:22.998181+00:00",
+  "generatedAt": "2026-12-21T03:11:00.986620+00:00",
   "source": {
     "mode": "tencent-sheet-snapshot",
     "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB",
@@ -25,7 +25,11 @@
       },
       {
         "tab": "p78z0j",
-        "sha256": "ce43e1101dfb35e6c0f1107fb9ce0efb161621e382005cba8a76e0b13d3e552c"
+        "sha256": "fccf9c4fbd60dd333a14441737ae92cff946b4b4f93e4468c81aba971bd219a3"
+      },
+      {
+        "tab": "drli0x",
+        "sha256": "14cb4b8c2acb61d722a4bc09cc717c65eea83a51bbede7a280bcdd698c3708c2"
       }
     ]
   },
@@ -60929,6 +60933,22 @@
                     "raw": "0",
                     "sourceCell": "EG3",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 4358509668,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4358509668",
+                    "sourceCell": "IE3",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5194109821,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5194109821",
+                    "sourceCell": "IN3",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61021,6 +61041,22 @@
                     "raw": "0",
                     "sourceCell": "EG4",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 3072932490,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3072932490",
+                    "sourceCell": "IE4",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5588304131,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5588304131",
+                    "sourceCell": "IN4",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61113,6 +61149,22 @@
                     "raw": "0",
                     "sourceCell": "EG6",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 3393067576,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3393067576",
+                    "sourceCell": "IE6",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5092727667,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5092727667",
+                    "sourceCell": "IN6",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61205,6 +61257,22 @@
                     "raw": "0",
                     "sourceCell": "EG7",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 2580250206,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "2580250206",
+                    "sourceCell": "IE7",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5033510225,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5033510225",
+                    "sourceCell": "IN7",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61297,6 +61365,22 @@
                     "raw": "0",
                     "sourceCell": "EG9",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 3892654395,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3892654395",
+                    "sourceCell": "IE9",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5150240641,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5150240641",
+                    "sourceCell": "IN9",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61389,6 +61473,22 @@
                     "raw": "0",
                     "sourceCell": "EG10",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 2599112439,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "2599112439",
+                    "sourceCell": "IE10",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5482235228,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5482235228",
+                    "sourceCell": "IN10",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61481,6 +61581,22 @@
                     "raw": "0",
                     "sourceCell": "EG12",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 16491967984,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "16491967984",
+                    "sourceCell": "IE12",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5074312910,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5074312910",
+                    "sourceCell": "IN12",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61573,6 +61689,22 @@
                     "raw": "0",
                     "sourceCell": "EG13",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 15181863765,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "15181863765",
+                    "sourceCell": "IE13",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 7079965436,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "7079965436",
+                    "sourceCell": "IN13",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61665,6 +61797,22 @@
                     "raw": "0",
                     "sourceCell": "EG15",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 16826212969,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "16826212969",
+                    "sourceCell": "IE15",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5111179980,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5111179980",
+                    "sourceCell": "IN15",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61757,6 +61905,22 @@
                     "raw": "0",
                     "sourceCell": "EG16",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 14978306065,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "14978306065",
+                    "sourceCell": "IE16",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 7194539053,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "7194539053",
+                    "sourceCell": "IN16",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61849,6 +62013,22 @@
                     "raw": "0",
                     "sourceCell": "EG18",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 18534532589,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "18534532589",
+                    "sourceCell": "IE18",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4815346292,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4815346292",
+                    "sourceCell": "IN18",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -61941,6 +62121,22 @@
                     "raw": "0",
                     "sourceCell": "EG19",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 15699614291,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "15699614291",
+                    "sourceCell": "IE19",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 9107669942,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "9107669942",
+                    "sourceCell": "IN19",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -62033,6 +62229,22 @@
                     "raw": "0",
                     "sourceCell": "EG21",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 17620150163,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "17620150163",
+                    "sourceCell": "IE21",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 4906675015,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "4906675015",
+                    "sourceCell": "IN21",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -62125,6 +62337,22 @@
                     "raw": "0",
                     "sourceCell": "EG22",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 15132891556,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "15132891556",
+                    "sourceCell": "IE22",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 10115873787,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "10115873787",
+                    "sourceCell": "IN22",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -62217,6 +62445,22 @@
                     "raw": "0",
                     "sourceCell": "EG24",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 5274053146,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5274053146",
+                    "sourceCell": "IE24",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5106009316,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5106009316",
+                    "sourceCell": "IN24",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               },
@@ -62309,6 +62553,22 @@
                     "raw": "0",
                     "sourceCell": "EG25",
                     "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+                  },
+                  "appInstructionCount": {
+                    "value": 3172368932,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "3172368932",
+                    "sourceCell": "IE25",
+                    "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+                  },
+                  "renderServiceInstructionCount": {
+                    "value": 5660340869,
+                    "unit": "instructions",
+                    "status": "available",
+                    "raw": "5660340869",
+                    "sourceCell": "IN25",
+                    "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
                   }
                 }
               }
@@ -62415,6 +62675,22 @@
                 "raw": "0",
                 "sourceCell": "EG3",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 4358509668,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4358509668",
+                "sourceCell": "IE3",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5194109821,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5194109821",
+                "sourceCell": "IN3",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62507,6 +62783,22 @@
                 "raw": "0",
                 "sourceCell": "EG4",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 3072932490,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3072932490",
+                "sourceCell": "IE4",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5588304131,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5588304131",
+                "sourceCell": "IN4",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62599,6 +62891,22 @@
                 "raw": "0",
                 "sourceCell": "EG6",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 3393067576,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3393067576",
+                "sourceCell": "IE6",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5092727667,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5092727667",
+                "sourceCell": "IN6",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62691,6 +62999,22 @@
                 "raw": "0",
                 "sourceCell": "EG7",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 2580250206,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "2580250206",
+                "sourceCell": "IE7",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5033510225,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5033510225",
+                "sourceCell": "IN7",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62783,6 +63107,22 @@
                 "raw": "0",
                 "sourceCell": "EG9",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 3892654395,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3892654395",
+                "sourceCell": "IE9",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5150240641,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5150240641",
+                "sourceCell": "IN9",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62875,6 +63215,22 @@
                 "raw": "0",
                 "sourceCell": "EG10",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 2599112439,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "2599112439",
+                "sourceCell": "IE10",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5482235228,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5482235228",
+                "sourceCell": "IN10",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -62967,6 +63323,22 @@
                 "raw": "0",
                 "sourceCell": "EG12",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 16491967984,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "16491967984",
+                "sourceCell": "IE12",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5074312910,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5074312910",
+                "sourceCell": "IN12",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63059,6 +63431,22 @@
                 "raw": "0",
                 "sourceCell": "EG13",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 15181863765,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "15181863765",
+                "sourceCell": "IE13",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 7079965436,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "7079965436",
+                "sourceCell": "IN13",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63151,6 +63539,22 @@
                 "raw": "0",
                 "sourceCell": "EG15",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 16826212969,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "16826212969",
+                "sourceCell": "IE15",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5111179980,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5111179980",
+                "sourceCell": "IN15",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63243,6 +63647,22 @@
                 "raw": "0",
                 "sourceCell": "EG16",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 14978306065,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "14978306065",
+                "sourceCell": "IE16",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 7194539053,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "7194539053",
+                "sourceCell": "IN16",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63335,6 +63755,22 @@
                 "raw": "0",
                 "sourceCell": "EG18",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 18534532589,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "18534532589",
+                "sourceCell": "IE18",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4815346292,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4815346292",
+                "sourceCell": "IN18",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63427,6 +63863,22 @@
                 "raw": "0",
                 "sourceCell": "EG19",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 15699614291,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "15699614291",
+                "sourceCell": "IE19",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 9107669942,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "9107669942",
+                "sourceCell": "IN19",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63519,6 +63971,22 @@
                 "raw": "0",
                 "sourceCell": "EG21",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 17620150163,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "17620150163",
+                "sourceCell": "IE21",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 4906675015,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "4906675015",
+                "sourceCell": "IN21",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63611,6 +64079,22 @@
                 "raw": "0",
                 "sourceCell": "EG22",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 15132891556,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "15132891556",
+                "sourceCell": "IE22",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 10115873787,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "10115873787",
+                "sourceCell": "IN22",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63703,6 +64187,22 @@
                 "raw": "0",
                 "sourceCell": "EG24",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 5274053146,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5274053146",
+                "sourceCell": "IE24",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5106009316,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5106009316",
+                "sourceCell": "IN24",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           },
@@ -63795,6 +64295,22 @@
                 "raw": "0",
                 "sourceCell": "EG25",
                 "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-08"
+              },
+              "appInstructionCount": {
+                "value": 3172368932,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "3172368932",
+                "sourceCell": "IE25",
+                "sourceHeader": "指令数(1.12.0-0.2.0-08)"
+              },
+              "renderServiceInstructionCount": {
+                "value": 5660340869,
+                "unit": "instructions",
+                "status": "available",
+                "raw": "5660340869",
+                "sourceCell": "IN25",
+                "sourceHeader": "render_service指令数(1.12.0-0.2.0-8)"
               }
             }
           }
@@ -63811,6 +64327,3014 @@
           "extension": "klib",
           "url": "https://maven.eazytec-cloud.com/nexus/service/rest/v1/search/assets?maven.groupId=org.jetbrains.compose.ui&maven.artifactId=ui-ohosarm64&maven.baseVersion=1.12.2-0.2.0-08",
           "artifactUrl": "https://maven.eazytec-cloud.com/nexus/repository/maven-develop/org/jetbrains/compose/ui/ui-ohosarm64/1.12.2-0.2.0-08/ui-ohosarm64-1.12.2-0.2.0-08.klib"
+        }
+      }
+    },
+    {
+      "recordId": "cmp-3fc757426a3eb6f2dc7d42b8",
+      "reportTime": null,
+      "basicInfo": {
+        "frameworkType": "cmp",
+        "frameworkVersion": "1.12.2-0.2.0-09",
+        "buildInfo": {},
+        "testInfo": {},
+        "sizeInfo": {}
+      },
+      "extensionInfo": {
+        "tags": [
+          "CMP",
+          "性能测试",
+          "1.12.2-0.2.0-09"
+        ],
+        "customFields": [
+          {
+            "key": "sourceSheet",
+            "label": "数据工作表",
+            "valueType": "string",
+            "value": "1.12.2-0.2.0-09"
+          },
+          {
+            "key": "sourceUrl",
+            "label": "腾讯文档",
+            "valueType": "string",
+            "value": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+          },
+          {
+            "key": "benchmarkResults",
+            "label": "性能测试结果",
+            "valueType": "object",
+            "value": [
+              {
+                "scenario": "Picture 100 非lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 3,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 43.08,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "43.08",
+                    "sourceCell": "F3",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 76.07,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "76.07",
+                    "sourceCell": "AK3",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 119.91,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "119.91",
+                    "sourceCell": "BP3",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.19,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.19",
+                    "sourceCell": "CU3",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 221.06,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "221.06",
+                    "sourceCell": "FF3",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 239.96,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "239.96",
+                    "sourceCell": "GK3",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 135.53,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "135.53",
+                    "sourceCell": "HP3",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0008,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0008",
+                    "sourceCell": "DZ3",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP3",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "Picture 100 非lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 4,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 52.27,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "52.27",
+                    "sourceCell": "F4",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 99.28,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "99.28",
+                    "sourceCell": "AK4",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 119.32,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "119.32",
+                    "sourceCell": "BP4",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.1,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.1",
+                    "sourceCell": "CU4",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 153.86,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "153.86",
+                    "sourceCell": "FF4",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 186.2,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "186.2",
+                    "sourceCell": "GK4",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 103.75,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "103.75",
+                    "sourceCell": "HP4",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0057,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0057",
+                    "sourceCell": "DZ4",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP4",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500Image lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 6,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 35.8,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "35.8",
+                    "sourceCell": "F6",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 74.98,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "74.98",
+                    "sourceCell": "AK6",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 119.98,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "119.98",
+                    "sourceCell": "BP6",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.17,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.17",
+                    "sourceCell": "CU6",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 194.79,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "194.79",
+                    "sourceCell": "FF6",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 209.03,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "209.03",
+                    "sourceCell": "GK6",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 124.13,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "124.13",
+                    "sourceCell": "HP6",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0002,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0002",
+                    "sourceCell": "DZ6",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP6",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500Image lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 7,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 41.07,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "41.07",
+                    "sourceCell": "F7",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 83.15,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "83.15",
+                    "sourceCell": "AK7",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.66,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.66",
+                    "sourceCell": "BP7",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.12,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.12",
+                    "sourceCell": "CU7",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 124.11,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "124.11",
+                    "sourceCell": "FF7",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 150.46,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "150.46",
+                    "sourceCell": "GK7",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 93.35,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "93.35",
+                    "sourceCell": "HP7",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0112,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0112",
+                    "sourceCell": "DZ7",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP7",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "List 1000 lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 9,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 36.99,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "36.99",
+                    "sourceCell": "F9",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 58.65,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "58.65",
+                    "sourceCell": "AK9",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 120.03,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.03",
+                    "sourceCell": "BP9",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.18,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.18",
+                    "sourceCell": "CU9",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 192.45,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "192.45",
+                    "sourceCell": "FF9",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 200.8,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "200.8",
+                    "sourceCell": "GK9",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 123.97,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "123.97",
+                    "sourceCell": "HP9",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "DZ9",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP9",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "List 1000 lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 10,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 42.14,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "42.14",
+                    "sourceCell": "F10",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 42.14,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "42.14",
+                    "sourceCell": "AK10",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.18,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.18",
+                    "sourceCell": "BP10",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.09,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.09",
+                    "sourceCell": "CU10",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 121.27,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "121.27",
+                    "sourceCell": "FF10",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 136.42,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "136.42",
+                    "sourceCell": "GK10",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 93.08,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "93.08",
+                    "sourceCell": "HP10",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0152,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0152",
+                    "sourceCell": "DZ10",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP10",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500View 非lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 12,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 67.55,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "67.55",
+                    "sourceCell": "F12",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 92.25,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "92.25",
+                    "sourceCell": "AK12",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 119.12,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "119.12",
+                    "sourceCell": "BP12",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.19,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.19",
+                    "sourceCell": "CU12",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 203.63,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "203.63",
+                    "sourceCell": "FF12",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 218.67,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "218.67",
+                    "sourceCell": "GK12",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 133.54,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "133.54",
+                    "sourceCell": "HP12",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0073,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0073",
+                    "sourceCell": "DZ12",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP12",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500View 非lazy，去text",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 13,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 75.32,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "75.32",
+                    "sourceCell": "F13",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 75.32,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "75.32",
+                    "sourceCell": "AK13",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.29,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.29",
+                    "sourceCell": "BP13",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.11,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.11",
+                    "sourceCell": "CU13",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 124.62,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "124.62",
+                    "sourceCell": "FF13",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 147.28,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "147.28",
+                    "sourceCell": "GK13",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 104.07,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "104.07",
+                    "sourceCell": "HP13",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0142,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0142",
+                    "sourceCell": "DZ13",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP13",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500ViewWBg 非lazy，去text，加背景色",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 15,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 66.04,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "66.04",
+                    "sourceCell": "F15",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 89.95,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "89.95",
+                    "sourceCell": "AK15",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.95,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.95",
+                    "sourceCell": "BP15",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.19,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.19",
+                    "sourceCell": "CU15",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 199.2,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "199.2",
+                    "sourceCell": "FF15",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 215.32,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "215.32",
+                    "sourceCell": "GK15",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 133.24,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "133.24",
+                    "sourceCell": "HP15",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0087,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0087",
+                    "sourceCell": "DZ15",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP15",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500ViewWBg 非lazy，去text，加背景色",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 16,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 73.3,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "73.3",
+                    "sourceCell": "F16",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 73.3,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "73.3",
+                    "sourceCell": "AK16",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.52,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.52",
+                    "sourceCell": "BP16",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.11,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.11",
+                    "sourceCell": "CU16",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 120.38,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "120.38",
+                    "sourceCell": "FF16",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 148,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "148",
+                    "sourceCell": "GK16",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 105.24,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "105.24",
+                    "sourceCell": "HP16",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0123,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0123",
+                    "sourceCell": "DZ16",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP16",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500Text 非lazy",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 18,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 304.88,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "304.88",
+                    "sourceCell": "F18",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 327.4,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "327.4",
+                    "sourceCell": "AK18",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 116.07,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "116.07",
+                    "sourceCell": "BP18",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.17,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.17",
+                    "sourceCell": "CU18",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 225.9,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "225.9",
+                    "sourceCell": "FF18",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 236.8,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "236.8",
+                    "sourceCell": "GK18",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 164.8,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "164.8",
+                    "sourceCell": "HP18",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0328,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0328",
+                    "sourceCell": "DZ18",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP18",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1500Text 非lazy",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 19,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 533.32,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "533.32",
+                    "sourceCell": "F19",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 533.32,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "533.32",
+                    "sourceCell": "AK19",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.43,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.43",
+                    "sourceCell": "BP19",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.1,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.1",
+                    "sourceCell": "CU19",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 172.88,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "172.88",
+                    "sourceCell": "FF19",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 187.27,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "187.27",
+                    "sourceCell": "GK19",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 163.97,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "163.97",
+                    "sourceCell": "HP19",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0131,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0131",
+                    "sourceCell": "DZ19",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP19",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1400TextWBg 非lazy，加背景色",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 21,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 289,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "289",
+                    "sourceCell": "F21",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 307.74,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "307.74",
+                    "sourceCell": "AK21",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 116.8,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "116.8",
+                    "sourceCell": "BP21",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.18,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.18",
+                    "sourceCell": "CU21",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 226.38,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "226.38",
+                    "sourceCell": "FF21",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 236.7,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "236.7",
+                    "sourceCell": "GK21",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 162.51,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "162.51",
+                    "sourceCell": "HP21",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0267,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0267",
+                    "sourceCell": "DZ21",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP21",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "1400TextWBg 非lazy，加背景色",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 22,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 489.99,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "489.99",
+                    "sourceCell": "F22",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 489.99,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "489.99",
+                    "sourceCell": "AK22",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.58,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.58",
+                    "sourceCell": "BP22",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.11,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.11",
+                    "sourceCell": "CU22",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 170.36,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "170.36",
+                    "sourceCell": "FF22",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 187.81,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "187.81",
+                    "sourceCell": "GK22",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 162.32,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "162.32",
+                    "sourceCell": "HP22",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0118,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0118",
+                    "sourceCell": "DZ22",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP22",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "仿淘宝页面",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+                "renderer": "skia",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 24,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 61.64,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "61.64",
+                    "sourceCell": "F24",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 104.48,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "104.48",
+                    "sourceCell": "AK24",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.67,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.67",
+                    "sourceCell": "BP24",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 120.18,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "120.18",
+                    "sourceCell": "CU24",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 259.03,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "259.03",
+                    "sourceCell": "FF24",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 284.06,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "284.06",
+                    "sourceCell": "GK24",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 147.61,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "147.61",
+                    "sourceCell": "HP24",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0111,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0111",
+                    "sourceCell": "DZ24",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP24",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              },
+              {
+                "scenario": "仿淘宝页面",
+                "platform": "HarmonyOS",
+                "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+                "renderer": "fusion",
+                "versions": {
+                  "kmp": "2.4.21-0.2.0-05",
+                  "cmp": "1.12.2-0.2.0-09",
+                  "skiko": "0.150.2-0.2.0-06"
+                },
+                "dataRole": "sheet_result",
+                "measurementDate": null,
+                "source": {
+                  "sheet": "1.12.2-0.2.0-09",
+                  "row": 25,
+                  "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+                },
+                "metrics": {
+                  "responseTimeMs": {
+                    "value": 62.35,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "62.35",
+                    "sourceCell": "F25",
+                    "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "completionTimeMs": {
+                    "value": 88.62,
+                    "unit": "ms",
+                    "status": "available",
+                    "raw": "88.62",
+                    "sourceCell": "AK25",
+                    "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+                  },
+                  "presentFenceFps": {
+                    "value": 118.73,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "118.73",
+                    "sourceCell": "BP25",
+                    "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+                  },
+                  "rsFps": {
+                    "value": 121.1,
+                    "unit": "FPS",
+                    "status": "available",
+                    "raw": "121.1",
+                    "sourceCell": "CU25",
+                    "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+                  },
+                  "averageMemoryMb": {
+                    "value": 171.18,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "171.18",
+                    "sourceCell": "FF25",
+                    "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+                  },
+                  "peakMemoryMb": {
+                    "value": 188.72,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "188.72",
+                    "sourceCell": "GK25",
+                    "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+                  },
+                  "backgroundMemoryMb": {
+                    "value": 125.51,
+                    "unit": "MB",
+                    "status": "available",
+                    "raw": "125.51",
+                    "sourceCell": "HP25",
+                    "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioPf": {
+                    "value": 0.0106,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0.0106",
+                    "sourceCell": "DZ25",
+                    "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+                  },
+                  "droppedFrameRatioRs": {
+                    "value": 0,
+                    "unit": "ratio",
+                    "status": "available",
+                    "raw": "0",
+                    "sourceCell": "EP25",
+                    "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "key": "versionTime",
+            "label": "版本时间（Maven 软件包更新时间）",
+            "valueType": "string",
+            "value": "2026-12-17T12:54:52.847+08:00"
+          }
+        ],
+        "remark": "测量日期和构建、包体积、功能测试统计未在源表中提供。"
+      },
+      "cmpData": {
+        "sheet": "1.12.2-0.2.0-09",
+        "benchmarks": [
+          {
+            "scenario": "Picture 100 非lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 3,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 43.08,
+                "unit": "ms",
+                "status": "available",
+                "raw": "43.08",
+                "sourceCell": "F3",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 76.07,
+                "unit": "ms",
+                "status": "available",
+                "raw": "76.07",
+                "sourceCell": "AK3",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 119.91,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "119.91",
+                "sourceCell": "BP3",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.19,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.19",
+                "sourceCell": "CU3",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 221.06,
+                "unit": "MB",
+                "status": "available",
+                "raw": "221.06",
+                "sourceCell": "FF3",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 239.96,
+                "unit": "MB",
+                "status": "available",
+                "raw": "239.96",
+                "sourceCell": "GK3",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 135.53,
+                "unit": "MB",
+                "status": "available",
+                "raw": "135.53",
+                "sourceCell": "HP3",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0008,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0008",
+                "sourceCell": "DZ3",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP3",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "Picture 100 非lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 4,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 52.27,
+                "unit": "ms",
+                "status": "available",
+                "raw": "52.27",
+                "sourceCell": "F4",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 99.28,
+                "unit": "ms",
+                "status": "available",
+                "raw": "99.28",
+                "sourceCell": "AK4",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 119.32,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "119.32",
+                "sourceCell": "BP4",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.1,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.1",
+                "sourceCell": "CU4",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 153.86,
+                "unit": "MB",
+                "status": "available",
+                "raw": "153.86",
+                "sourceCell": "FF4",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 186.2,
+                "unit": "MB",
+                "status": "available",
+                "raw": "186.2",
+                "sourceCell": "GK4",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 103.75,
+                "unit": "MB",
+                "status": "available",
+                "raw": "103.75",
+                "sourceCell": "HP4",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0057,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0057",
+                "sourceCell": "DZ4",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP4",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500Image lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 6,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 35.8,
+                "unit": "ms",
+                "status": "available",
+                "raw": "35.8",
+                "sourceCell": "F6",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 74.98,
+                "unit": "ms",
+                "status": "available",
+                "raw": "74.98",
+                "sourceCell": "AK6",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 119.98,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "119.98",
+                "sourceCell": "BP6",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.17,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.17",
+                "sourceCell": "CU6",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 194.79,
+                "unit": "MB",
+                "status": "available",
+                "raw": "194.79",
+                "sourceCell": "FF6",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 209.03,
+                "unit": "MB",
+                "status": "available",
+                "raw": "209.03",
+                "sourceCell": "GK6",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 124.13,
+                "unit": "MB",
+                "status": "available",
+                "raw": "124.13",
+                "sourceCell": "HP6",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0002,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0002",
+                "sourceCell": "DZ6",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP6",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500Image lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 7,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 41.07,
+                "unit": "ms",
+                "status": "available",
+                "raw": "41.07",
+                "sourceCell": "F7",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 83.15,
+                "unit": "ms",
+                "status": "available",
+                "raw": "83.15",
+                "sourceCell": "AK7",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.66,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.66",
+                "sourceCell": "BP7",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.12,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.12",
+                "sourceCell": "CU7",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 124.11,
+                "unit": "MB",
+                "status": "available",
+                "raw": "124.11",
+                "sourceCell": "FF7",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 150.46,
+                "unit": "MB",
+                "status": "available",
+                "raw": "150.46",
+                "sourceCell": "GK7",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 93.35,
+                "unit": "MB",
+                "status": "available",
+                "raw": "93.35",
+                "sourceCell": "HP7",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0112,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0112",
+                "sourceCell": "DZ7",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP7",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "List 1000 lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 9,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 36.99,
+                "unit": "ms",
+                "status": "available",
+                "raw": "36.99",
+                "sourceCell": "F9",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 58.65,
+                "unit": "ms",
+                "status": "available",
+                "raw": "58.65",
+                "sourceCell": "AK9",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 120.03,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.03",
+                "sourceCell": "BP9",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.18,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.18",
+                "sourceCell": "CU9",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 192.45,
+                "unit": "MB",
+                "status": "available",
+                "raw": "192.45",
+                "sourceCell": "FF9",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 200.8,
+                "unit": "MB",
+                "status": "available",
+                "raw": "200.8",
+                "sourceCell": "GK9",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 123.97,
+                "unit": "MB",
+                "status": "available",
+                "raw": "123.97",
+                "sourceCell": "HP9",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "DZ9",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP9",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "List 1000 lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 10,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 42.14,
+                "unit": "ms",
+                "status": "available",
+                "raw": "42.14",
+                "sourceCell": "F10",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 42.14,
+                "unit": "ms",
+                "status": "available",
+                "raw": "42.14",
+                "sourceCell": "AK10",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.18,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.18",
+                "sourceCell": "BP10",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.09,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.09",
+                "sourceCell": "CU10",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 121.27,
+                "unit": "MB",
+                "status": "available",
+                "raw": "121.27",
+                "sourceCell": "FF10",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 136.42,
+                "unit": "MB",
+                "status": "available",
+                "raw": "136.42",
+                "sourceCell": "GK10",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 93.08,
+                "unit": "MB",
+                "status": "available",
+                "raw": "93.08",
+                "sourceCell": "HP10",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0152,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0152",
+                "sourceCell": "DZ10",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP10",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500View 非lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 12,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 67.55,
+                "unit": "ms",
+                "status": "available",
+                "raw": "67.55",
+                "sourceCell": "F12",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 92.25,
+                "unit": "ms",
+                "status": "available",
+                "raw": "92.25",
+                "sourceCell": "AK12",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 119.12,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "119.12",
+                "sourceCell": "BP12",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.19,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.19",
+                "sourceCell": "CU12",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 203.63,
+                "unit": "MB",
+                "status": "available",
+                "raw": "203.63",
+                "sourceCell": "FF12",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 218.67,
+                "unit": "MB",
+                "status": "available",
+                "raw": "218.67",
+                "sourceCell": "GK12",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 133.54,
+                "unit": "MB",
+                "status": "available",
+                "raw": "133.54",
+                "sourceCell": "HP12",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0073,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0073",
+                "sourceCell": "DZ12",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP12",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500View 非lazy，去text",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 13,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 75.32,
+                "unit": "ms",
+                "status": "available",
+                "raw": "75.32",
+                "sourceCell": "F13",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 75.32,
+                "unit": "ms",
+                "status": "available",
+                "raw": "75.32",
+                "sourceCell": "AK13",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.29,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.29",
+                "sourceCell": "BP13",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.11,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.11",
+                "sourceCell": "CU13",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 124.62,
+                "unit": "MB",
+                "status": "available",
+                "raw": "124.62",
+                "sourceCell": "FF13",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 147.28,
+                "unit": "MB",
+                "status": "available",
+                "raw": "147.28",
+                "sourceCell": "GK13",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 104.07,
+                "unit": "MB",
+                "status": "available",
+                "raw": "104.07",
+                "sourceCell": "HP13",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0142,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0142",
+                "sourceCell": "DZ13",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP13",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500ViewWBg 非lazy，去text，加背景色",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 15,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 66.04,
+                "unit": "ms",
+                "status": "available",
+                "raw": "66.04",
+                "sourceCell": "F15",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 89.95,
+                "unit": "ms",
+                "status": "available",
+                "raw": "89.95",
+                "sourceCell": "AK15",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.95,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.95",
+                "sourceCell": "BP15",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.19,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.19",
+                "sourceCell": "CU15",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 199.2,
+                "unit": "MB",
+                "status": "available",
+                "raw": "199.2",
+                "sourceCell": "FF15",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 215.32,
+                "unit": "MB",
+                "status": "available",
+                "raw": "215.32",
+                "sourceCell": "GK15",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 133.24,
+                "unit": "MB",
+                "status": "available",
+                "raw": "133.24",
+                "sourceCell": "HP15",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0087,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0087",
+                "sourceCell": "DZ15",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP15",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500ViewWBg 非lazy，去text，加背景色",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 16,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 73.3,
+                "unit": "ms",
+                "status": "available",
+                "raw": "73.3",
+                "sourceCell": "F16",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 73.3,
+                "unit": "ms",
+                "status": "available",
+                "raw": "73.3",
+                "sourceCell": "AK16",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.52,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.52",
+                "sourceCell": "BP16",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.11,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.11",
+                "sourceCell": "CU16",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 120.38,
+                "unit": "MB",
+                "status": "available",
+                "raw": "120.38",
+                "sourceCell": "FF16",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 148,
+                "unit": "MB",
+                "status": "available",
+                "raw": "148",
+                "sourceCell": "GK16",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 105.24,
+                "unit": "MB",
+                "status": "available",
+                "raw": "105.24",
+                "sourceCell": "HP16",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0123,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0123",
+                "sourceCell": "DZ16",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP16",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500Text 非lazy",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 18,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 304.88,
+                "unit": "ms",
+                "status": "available",
+                "raw": "304.88",
+                "sourceCell": "F18",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 327.4,
+                "unit": "ms",
+                "status": "available",
+                "raw": "327.4",
+                "sourceCell": "AK18",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 116.07,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "116.07",
+                "sourceCell": "BP18",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.17,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.17",
+                "sourceCell": "CU18",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 225.9,
+                "unit": "MB",
+                "status": "available",
+                "raw": "225.9",
+                "sourceCell": "FF18",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 236.8,
+                "unit": "MB",
+                "status": "available",
+                "raw": "236.8",
+                "sourceCell": "GK18",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 164.8,
+                "unit": "MB",
+                "status": "available",
+                "raw": "164.8",
+                "sourceCell": "HP18",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0328,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0328",
+                "sourceCell": "DZ18",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP18",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1500Text 非lazy",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 19,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 533.32,
+                "unit": "ms",
+                "status": "available",
+                "raw": "533.32",
+                "sourceCell": "F19",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 533.32,
+                "unit": "ms",
+                "status": "available",
+                "raw": "533.32",
+                "sourceCell": "AK19",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.43,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.43",
+                "sourceCell": "BP19",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.1,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.1",
+                "sourceCell": "CU19",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 172.88,
+                "unit": "MB",
+                "status": "available",
+                "raw": "172.88",
+                "sourceCell": "FF19",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 187.27,
+                "unit": "MB",
+                "status": "available",
+                "raw": "187.27",
+                "sourceCell": "GK19",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 163.97,
+                "unit": "MB",
+                "status": "available",
+                "raw": "163.97",
+                "sourceCell": "HP19",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0131,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0131",
+                "sourceCell": "DZ19",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP19",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1400TextWBg 非lazy，加背景色",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 21,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 289,
+                "unit": "ms",
+                "status": "available",
+                "raw": "289",
+                "sourceCell": "F21",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 307.74,
+                "unit": "ms",
+                "status": "available",
+                "raw": "307.74",
+                "sourceCell": "AK21",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 116.8,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "116.8",
+                "sourceCell": "BP21",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.18,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.18",
+                "sourceCell": "CU21",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 226.38,
+                "unit": "MB",
+                "status": "available",
+                "raw": "226.38",
+                "sourceCell": "FF21",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 236.7,
+                "unit": "MB",
+                "status": "available",
+                "raw": "236.7",
+                "sourceCell": "GK21",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 162.51,
+                "unit": "MB",
+                "status": "available",
+                "raw": "162.51",
+                "sourceCell": "HP21",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0267,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0267",
+                "sourceCell": "DZ21",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP21",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "1400TextWBg 非lazy，加背景色",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 22,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 489.99,
+                "unit": "ms",
+                "status": "available",
+                "raw": "489.99",
+                "sourceCell": "F22",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 489.99,
+                "unit": "ms",
+                "status": "available",
+                "raw": "489.99",
+                "sourceCell": "AK22",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.58,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.58",
+                "sourceCell": "BP22",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.11,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.11",
+                "sourceCell": "CU22",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 170.36,
+                "unit": "MB",
+                "status": "available",
+                "raw": "170.36",
+                "sourceCell": "FF22",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 187.81,
+                "unit": "MB",
+                "status": "available",
+                "raw": "187.81",
+                "sourceCell": "GK22",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 162.32,
+                "unit": "MB",
+                "status": "available",
+                "raw": "162.32",
+                "sourceCell": "HP22",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0118,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0118",
+                "sourceCell": "DZ22",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP22",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "仿淘宝页面",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（自渲染）",
+            "renderer": "skia",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 24,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 61.64,
+                "unit": "ms",
+                "status": "available",
+                "raw": "61.64",
+                "sourceCell": "F24",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 104.48,
+                "unit": "ms",
+                "status": "available",
+                "raw": "104.48",
+                "sourceCell": "AK24",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.67,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.67",
+                "sourceCell": "BP24",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 120.18,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "120.18",
+                "sourceCell": "CU24",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 259.03,
+                "unit": "MB",
+                "status": "available",
+                "raw": "259.03",
+                "sourceCell": "FF24",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 284.06,
+                "unit": "MB",
+                "status": "available",
+                "raw": "284.06",
+                "sourceCell": "GK24",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 147.61,
+                "unit": "MB",
+                "status": "available",
+                "raw": "147.61",
+                "sourceCell": "HP24",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0111,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0111",
+                "sourceCell": "DZ24",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP24",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          },
+          {
+            "scenario": "仿淘宝页面",
+            "platform": "HarmonyOS",
+            "platformLabel": "鸿蒙（Mate80Pro）（统一渲染）",
+            "renderer": "fusion",
+            "versions": {
+              "kmp": "2.4.21-0.2.0-05",
+              "cmp": "1.12.2-0.2.0-09",
+              "skiko": "0.150.2-0.2.0-06"
+            },
+            "dataRole": "sheet_result",
+            "measurementDate": null,
+            "source": {
+              "sheet": "1.12.2-0.2.0-09",
+              "row": 25,
+              "url": "https://docs.qq.com/sheet/DSkhGQUtZZWFFaWdB?tab=drli0x"
+            },
+            "metrics": {
+              "responseTimeMs": {
+                "value": 62.35,
+                "unit": "ms",
+                "status": "available",
+                "raw": "62.35",
+                "sourceCell": "F25",
+                "sourceHeader": "响应时延(ms) 1.12.2-0.2.0-09"
+              },
+              "completionTimeMs": {
+                "value": 88.62,
+                "unit": "ms",
+                "status": "available",
+                "raw": "88.62",
+                "sourceCell": "AK25",
+                "sourceHeader": "完成时延(ms) 1.12.2-0.2.0-09"
+              },
+              "presentFenceFps": {
+                "value": 118.73,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "118.73",
+                "sourceCell": "BP25",
+                "sourceHeader": "PresentFence FPS 1.12.2-0.2.0-09"
+              },
+              "rsFps": {
+                "value": 121.1,
+                "unit": "FPS",
+                "status": "available",
+                "raw": "121.1",
+                "sourceCell": "CU25",
+                "sourceHeader": "RS FPS 1.12.2-0.2.0-09"
+              },
+              "averageMemoryMb": {
+                "value": 171.18,
+                "unit": "MB",
+                "status": "available",
+                "raw": "171.18",
+                "sourceCell": "FF25",
+                "sourceHeader": "平均内存MB 1.12.2-0.2.0-09"
+              },
+              "peakMemoryMb": {
+                "value": 188.72,
+                "unit": "MB",
+                "status": "available",
+                "raw": "188.72",
+                "sourceCell": "GK25",
+                "sourceHeader": "峰值内存MB 1.12.2-0.2.0-09"
+              },
+              "backgroundMemoryMb": {
+                "value": 125.51,
+                "unit": "MB",
+                "status": "available",
+                "raw": "125.51",
+                "sourceCell": "HP25",
+                "sourceHeader": "后台稳定内存MB 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioPf": {
+                "value": 0.0106,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0.0106",
+                "sourceCell": "DZ25",
+                "sourceHeader": "丢帧率(PF) 1.12.2-0.2.0-09"
+              },
+              "droppedFrameRatioRs": {
+                "value": 0,
+                "unit": "ratio",
+                "status": "available",
+                "raw": "0",
+                "sourceCell": "EP25",
+                "sourceHeader": "丢帧率(RS) 1.12.2-0.2.0-09"
+              }
+            }
+          }
+        ],
+        "measurementDate": null,
+        "versionTime": "2026-12-17T04:54:52.847Z",
+        "versionTimestamp": 1797483292847,
+        "versionTimeSource": {
+          "type": "maven_asset_last_modified",
+          "field": "lastModified",
+          "repository": "maven-develop",
+          "groupId": "org.jetbrains.compose.ui",
+          "artifactId": "ui-ohosarm64",
+          "extension": "klib",
+          "url": "https://maven.eazytec-cloud.com/nexus/service/rest/v1/search/assets?maven.groupId=org.jetbrains.compose.ui&maven.artifactId=ui-ohosarm64&maven.baseVersion=1.12.2-0.2.0-09",
+          "artifactUrl": "https://maven.eazytec-cloud.com/nexus/repository/maven-develop/org/jetbrains/compose/ui/ui-ohosarm64/1.12.2-0.2.0-09/ui-ohosarm64-1.12.2-0.2.0-09.klib"
         }
       }
     }
